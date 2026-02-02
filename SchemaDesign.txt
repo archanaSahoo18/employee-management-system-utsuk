@@ -1,0 +1,51 @@
+
+ENTITIES & RELATIONSHIPS
+===========================================
+
+Department (1) -----------< Employee (Many)
+Employee (1) -------------< Leave_Request (Many)
+
+
+DEPARTMENT TABLE:
+
++----------------+
+|  Department    |
++----------------+
+| id (PK)        |
+| name           |
+| location       |
+| created_at     |
++----------------+
+
+
+EMPLOYEE TABLE
+
++---------------------------+
+|        Employee           |
++---------------------------+
+| id (PK)                   |
+| full_name                 |
+| email                     |
+| salary                    |
+| joining_date              |
+| created_at                |
+| updated_at                |
+| department_id (FK) ------> Department(id)
++---------------------------+
+
+
+LEAVE_REQUEST TABLE
+
++--------------------------------+
+|        Leave_Request           |
++--------------------------------+
+| id (PK)                        |
+| start_date                     |
+| end_date                       |
+| status (PENDING/APPROVED/REJ) |
+| reason                         |
+| created_at                     |
+| employee_id (FK) ------------> Employee(id)
++--------------------------------+
+
+
